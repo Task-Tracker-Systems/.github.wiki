@@ -41,6 +41,10 @@ For each host-system:
    - using UTF-8 encoding and `\n` line endings
    - export mechanism shall focus on serial interface (COM/UART)
 
+# Other notes
+
+ - Prototype fabrication (PCBA) by third-party (for example [JLCPCB](https://jlcpcb.com/)) is simplified if hardware components are selected which are available with that third-party.
+
 # Next meeting
 
  - regular meetings all 4 weeks beginning 2023-07-04 19:00-21:00 (Berlin time)

@@ -34,12 +34,12 @@ For each host-system:
 3. User wants to create tasks with unique names.
 4. User wants to delete tasks.
 5. User wants to export the recorded task data which is stored by the system. This includes:
-  - version number of the export format
-  - name of each task
-  - accumulated time in seconds for each task
-  - using a text-based format like JSON, XML (see rapidXML), CSV (to be determined)
-  - using UTF-8 encoding and `\n` line endings
-  - export mechanism shall focus on serial interface (COM/UART)
+   - version number of the export format
+   - name of each task
+   - accumulated time in seconds for each task
+   - using a text-based format like JSON, XML (see rapidXML), CSV (to be determined)
+   - using UTF-8 encoding and `\n` line endings
+   - export mechanism shall focus on serial interface (COM/UART)
 
 # Next meeting
 

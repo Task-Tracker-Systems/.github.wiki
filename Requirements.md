@@ -2,7 +2,7 @@
 
 For each host-system:
 
-1. User wants to record the time used for a task. Only the accumulated time is recorded, not every timestamp.
+1. User wants to record the time used for a task. Only the accumulated time per task is recorded, not every timestamp.
 2. User wants to list the times for each task (as a list).
 3. User wants to create tasks with unique names.
 4. User wants to delete tasks.

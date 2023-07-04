@@ -40,6 +40,7 @@ For each host-system:
    - using a text-based format like JSON, XML (see rapidXML), CSV (to be determined)
    - using UTF-8 encoding and `\n` line endings
    - export mechanism shall focus on serial interface (COM/UART)
+
 Added to the [requirements](https://github.com/Task-Tracker-Systems/.github/wiki/Requirements).
 
 # Other notes

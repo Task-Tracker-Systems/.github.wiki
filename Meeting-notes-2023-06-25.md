@@ -45,7 +45,7 @@ Added to the [requirements](https://github.com/Task-Tracker-Systems/.github/wiki
 
 # Other notes
 
- - Prototype fabrication (PCBA) by third-party (for example [JLCPCB](https://jlcpcb.com/)) is simplified if hardware components are selected which are available with that third-party.
+ - Prototype fabrication (PCBA) by third-party (for example [JLCPCB](https://jlcpcb.com/) or [PCBWAVE](https://www.pcbwave.com/)) is simplified if hardware components are selected which are available with that third-party.
 
 # Next meeting
 

@@ -1,0 +1,2 @@
+- Integration testing App and Device by using the simulated device (using Wokwi) and [TCP/RFC2217](https://docs.wokwi.com/vscode/project-config#serial-port-forwarding).
+- [Current version of the device](https://github.com/Task-Tracker-Systems/Task-Tracker-Device/commit/9cb94ec4f5b600eec71eeff0b3bb3f9580da11ea) dumps test data
